@@ -8,6 +8,8 @@ This tutorial will walk you through estimating the following using `ldsc`:
 
 Most of the workflow for each of these tasks is the same, which is why this tutorial covers all three. We will use summary statistics from the 2013 [PGC Cross-Disorder paper in the Lancet](http://www.ncbi.nlm.nih.gov/pubmed/23453885). This tutorial assumes that you have already downloaded and installed `python` and `ldsc`. If you have not already done this, see the instructions in the [README](https://github.com/bulik/ldsc).
 
+For how to generate figures of the genetic correlations, see [here](https://github.com/Nealelab/ldsc/wiki/Visualizing-correlations).
+
 This tutorial requires downloading about 75 MB of data.
 
 ## TL;DR
