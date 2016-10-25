@@ -7,16 +7,16 @@ A working implementation of the code used for the papers can be found [here](htt
 Usage:
     `Rscript plot_ldsc_corrplot.R CORR_VALUE_FILE P_VALUE_FILE NUM_TESTS`
 
-N.B.: the input files need to be symmetrical (minus the header in correlation file used for phenotype names). If `NUM_TESTS` is zero, Bonferroni correction for multiple testing is done based on all tests in the input file; otherwise, e.g. if plotting a non-symmetrical matrix, enter number of tests. 
+N.B.: both input files are expected to be tab-delimited, and need to be symmetrical (minus the header in correlation file used for phenotype names). If `NUM_TESTS` is zero, Bonferroni correction for multiple testing is done based on all tests in the input file; otherwise, e.g. if plotting a non-symmetrical matrix, enter number of tests. 
 
 
-The `CORR_VALUE_FILE` looks like (tab-delimited):  
+The `CORR_VALUE_FILE` should look like:  
 Trait1 &emsp; Trait2 &emsp; Trait3  
 1&emsp;0.1&emsp;0.3  
 0.1&emsp;1&emsp;0.5  
 0.3&emsp;0.5&emsp;1
 
-and `P_VALUE_FILE` looks like (tab-delimited):  
+while the `P_VALUE_FILE` should look like:  
 1&emsp;0.1&emsp;0.05  
 0.1&emsp;1&emsp;0.5  
 0.05&emsp;0.5&emsp;1  
