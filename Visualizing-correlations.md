@@ -7,20 +7,20 @@ A working implementation of the code used for the papers can be found [here](htt
 Usage:
     `Rscript plot_ldsc_corrplot.R CORR_VALUE_FILE P_VALUE_FILE NUM_TESTS`
 
-where `CORR_VALUE_FILE` looks like:
+N.B.: the input files need to be symmetrical (minus the header in correlation file used for phenotype names). If `NUM_TESTS` is zero, Bonferroni correction for multiple testing is done based on all tests in the input file; otherwise, e.g. if plotting a non-symmetrical matrix, enter number of tests. 
 
-| Trait1 | Trait2 | Trait3
-| ------ | ------ | ------ |
-| 1 | 0.1 | 0.3
-| 0.1 | 1 | 0.5
-| 0.3 | 0.5 | 1
 
-and the p-value file looks like:
+The `CORR_VALUE_FILE` looks like (tab-delimited):  
+Trait1 &emsp; Trait2 &emsp; Trait3  
+1&emsp;0.1&emsp;0.3  
+0.1&emsp;1&emsp;0.5  
+0.3&emsp;0.5&emsp;1
 
-|   |   |  |  
-| ---- | ---- | ---- |
-| 1 | 0.1 | 0.05
-| 0.1 | 1 | 0.5
-| 0.05 | 0.5 | 1
+and `P_VALUE_FILE` looks like (tab-delimited):  
+1&emsp;0.1&emsp;0.05  
+0.1&emsp;1&emsp;0.5  
+0.05&emsp;0.5&emsp;1  
 
-The input files need to be symmetrical (minus the header in correlation file used for phenotype names). If `NUM_TESTS` is zero, Bonferroni correction for multiple testing is done based on all tests in the input file; otherwise, e.g. if plotting a non-symmetrical matrix, enter number of tests. 
+This should give you the following plot:
+![Correlation plot](https://personal.broadinstitute.org/rwalters/ldsc_misc/example.png)
+
